@@ -1,0 +1,51 @@
+cluster     100000: Bezug 64579, CP-SAT 64579, 530 Kanten, 1.0 s: bestätigt
+cluster     100001: Bezug 69542, CP-SAT 69542, 1362 Kanten, 11.6 s: bestätigt
+cluster     100002: Bezug 65528, CP-SAT 65528, 798 Kanten, 1.0 s: bestätigt
+cluster     100003: Bezug 74592, CP-SAT 74592, 387 Kanten, 0.3 s: bestätigt
+cluster     100004: Bezug 67825, CP-SAT 67825, 928 Kanten, 3.5 s: bestätigt
+cluster     100005: Bezug 70386, CP-SAT 70386, 687 Kanten, 0.9 s: bestätigt
+cluster     100006: Bezug 78206, CP-SAT 78206, 774 Kanten, 1.2 s: bestätigt
+cluster     100007: Bezug 73173, CP-SAT 73173, 557 Kanten, 0.5 s: bestätigt
+cluster     100008: Bezug 66357, CP-SAT 66357, 1256 Kanten, 3.7 s: bestätigt
+cluster     100009: Bezug 69812, CP-SAT 69812, 895 Kanten, 2.3 s: bestätigt
+cluster_eng 100000: Bezug 28516, CP-SAT 28516, 2233 Kanten, 6.6 s: bestätigt
+cluster_eng 100001: Bezug 33462, CP-SAT 33462, 2111 Kanten, 14.8 s: bestätigt
+cluster_eng 100002: Bezug 25692, CP-SAT 25692, 1963 Kanten, 3.5 s: bestätigt
+cluster_eng 100003: Bezug 26573, CP-SAT 26573, 1159 Kanten, 3.5 s: bestätigt
+cluster_eng 100004: Bezug 30660, CP-SAT 30660, 2119 Kanten, 1.6 s: bestätigt
+cluster_eng 100005: Bezug 32548, CP-SAT 32548, 1045 Kanten, 3.9 s: bestätigt
+cluster_eng 100006: Bezug 31566, CP-SAT 31566, 1398 Kanten, 2.6 s: bestätigt
+cluster_eng 100007: Bezug 32290, CP-SAT 32290, 832 Kanten, 0.8 s: bestätigt
+cluster_eng 100008: Bezug 31250, CP-SAT 31250, 899 Kanten, 0.8 s: bestätigt
+cluster_eng 100009: Bezug 33232, CP-SAT 33232, 1613 Kanten, 3.1 s: bestätigt
+gitter      100000: Bezug 118274, CP-SAT 118274, 594 Kanten, 7.2 s: bestätigt
+gitter      100001: Bezug 120018, CP-SAT 120018, 788 Kanten, 20.0 s: offen (CP-SAT-Schranke 119896)
+gitter      100002: Bezug 118173, CP-SAT 118173, 1236 Kanten, 20.1 s: offen (CP-SAT-Schranke 117958)
+gitter      100003: Bezug 118944, CP-SAT 118944, 713 Kanten, 8.6 s: bestätigt
+gitter      100004: Bezug 118916, CP-SAT 118916, 432 Kanten, 0.4 s: bestätigt
+gitter      100005: Bezug 120589, CP-SAT 120589, 862 Kanten, 11.1 s: bestätigt
+gitter      100006: Bezug 119081, CP-SAT 119081, 680 Kanten, 9.2 s: bestätigt
+gitter      100007: Bezug 118438, CP-SAT 118438, 732 Kanten, 2.4 s: bestätigt
+gitter      100008: Bezug 120976, CP-SAT 120976, 721 Kanten, 5.1 s: bestätigt
+gitter      100009: Bezug 118689, CP-SAT 118689, 968 Kanten, 20.1 s: offen (CP-SAT-Schranke 118529)
+gleich      100000: Bezug 105871, CP-SAT 105871, 2292 Kanten, 20.1 s: offen (CP-SAT-Schranke 105595)
+gleich      100001: Bezug 107066, CP-SAT 107066, 985 Kanten, 4.2 s: bestätigt
+gleich      100002: Bezug 106133, CP-SAT 106133, 991 Kanten, 1.8 s: bestätigt
+gleich      100003: Bezug 102388, CP-SAT 102388, 4182 Kanten, 20.2 s: offen (CP-SAT-Schranke 101584)
+gleich      100004: Bezug 107059, CP-SAT 107059, 755 Kanten, 1.2 s: bestätigt
+gleich      100005: Bezug 108688, CP-SAT 108688, 2294 Kanten, 20.1 s: offen (CP-SAT-Schranke 108499)
+gleich      100006: Bezug 107411, CP-SAT 107411, 2113 Kanten, 20.1 s: offen (CP-SAT-Schranke 107130)
+gleich      100007: Bezug 104250, CP-SAT 104250, 1084 Kanten, 4.8 s: bestätigt
+gleich      100008: Bezug 106809, CP-SAT 106809, 1340 Kanten, 7.9 s: bestätigt
+gleich      100009: Bezug 110289, CP-SAT 110289, 1068 Kanten, 2.8 s: bestätigt
+netz        100000: Bezug 41232, CP-SAT 41232, 3857 Kanten, 8.0 s: bestätigt
+netz        100001: Bezug 36425, CP-SAT 36425, 3111 Kanten, 0.9 s: bestätigt
+netz        100002: Bezug 40554, CP-SAT 40554, 824 Kanten, 0.3 s: bestätigt
+netz        100003: Bezug 42841, CP-SAT 42841, 1550 Kanten, 9.7 s: bestätigt
+netz        100004: Bezug 37366, CP-SAT 37366, 1463 Kanten, 1.0 s: bestätigt
+netz        100006: Bezug 31351, CP-SAT 31351, 833 Kanten, 0.5 s: bestätigt
+netz        100007: Bezug 34455, CP-SAT 34455, 3911 Kanten, 11.9 s: bestätigt
+netz        100008: Bezug 40144, CP-SAT 40144, 348 Kanten, 0.1 s: bestätigt
+netz        100009: Bezug 41414, CP-SAT 41414, 314 Kanten, 0.1 s: bestätigt
+bestätigt 42, in der Zeit nicht bewiesen 7, Widersprüche 0
+GESAMT: 49 Prüfungen, 0 Fehler

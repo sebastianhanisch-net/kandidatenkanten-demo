@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+# nur für den Erzeuger der Messreihe (tools/kdk_make_tables.py: bewiesene Optima bei 200 Orten)
+highspy==1.16.1

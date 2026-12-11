@@ -1,0 +1,4 @@
+== --check (Stichprobe, alle Groessen)
+GESAMT: 6 Karten nachgerechnet, 0 Abweichungen
+== --check --alle 500 (jede Karte mit 500 Orten, alle Laeufe)
+GESAMT: 50 Karten nachgerechnet, 0 Abweichungen

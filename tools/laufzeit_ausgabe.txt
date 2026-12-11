@@ -1,0 +1,23 @@
+(1) Rechnung bzw. Laden einer Karte
+n=200  gleich     : neue Karte rechnen  2.3 s (davon Knotenpreise 1.0 s), anderes K  0.8 s
+n=200  cluster    : neue Karte rechnen  2.0 s (davon Knotenpreise 0.8 s), anderes K  0.7 s
+n=200  cluster_eng: neue Karte rechnen  1.9 s (davon Knotenpreise 0.8 s), anderes K  0.7 s
+n=200  gitter     : neue Karte rechnen  2.3 s (davon Knotenpreise 0.8 s), anderes K  1.0 s
+n=200  netz       : neue Karte rechnen  2.3 s (davon Knotenpreise 0.8 s), anderes K  0.9 s
+n=500  gleich     : vorgerechnete Karte laden  0.0 s
+n=500  cluster    : vorgerechnete Karte laden  0.1 s
+n=500  cluster_eng: vorgerechnete Karte laden  0.1 s
+n=500  gitter     : vorgerechnete Karte laden  0.0 s
+n=500  netz       : vorgerechnete Karte laden  0.1 s
+n=1000 gleich     : vorgerechnete Karte laden  0.1 s
+n=1000 cluster    : vorgerechnete Karte laden  0.2 s
+n=1000 cluster_eng: vorgerechnete Karte laden  0.2 s
+n=1000 gitter     : vorgerechnete Karte laden  0.1 s
+n=1000 netz       : vorgerechnete Karte laden  0.2 s
+2026-12-11 13:24:30.127 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+(2) Ganzer Skriptlauf der App nach dem Wechsel auf eine neue Karte (AppTest)
+erster Aufruf (n=1000, Straßennetz):  1.0 s
+n=500 : 5 Wechsel auf eine neue Karte,  0.1 bis  0.2 s
+n=1000: 5 Wechsel auf eine neue Karte,  0.2 bis  0.4 s
+n=200 : 5 Wechsel auf eine neue Karte,  2.0 bis  2.5 s
+GESAMT: 31 Messungen
