@@ -63,6 +63,21 @@ st.html(kopf_css(dunkel))
 with st.container(key="kopf"):
     st.title("🧭 Welche Nachbarn muss man kennen?")
 st.markdown(TX.EINLEITUNG)
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/kandidatenkanten-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Wer eine lange Rundreise Schritt für Schritt verbessert, probiert nicht jede Verbindung aus. Jeder Ort bekommt eine kurze Liste von Nachbarn, und neue Verbindungen entstehen nur zwischen Orten, von denen einer auf der Liste des anderen steht.
+
+Diese Demo vergleicht drei Arten, die Liste zu füllen: die nächsten Orte, die nächsten Orte aus jeder Himmelsrichtung und die Orte, die zu einem möglichst billigen Verbindungsnetz aller Orte am besten passen. Die Suche ist für alle drei gleich, und alle bekommen gleich viel Rechenarbeit.
+
+Der Haken: Fast alle Kanten der besten Tour auf der Liste zu haben, heißt nicht, die ganze Tour auf der Liste zu haben. Gerade die langen Verbindungen zwischen zwei Haufen fehlen leicht. Wie viel das ausmacht, hängt von der Karte ab; alle Karten sind erfunden.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/kandidatenkanten-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.markdown(TX.KERNBOTSCHAFT)
 st.markdown(TX.ZWEITER_ABSATZ)
 
@@ -284,11 +299,33 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/kandidatenkanten-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind $n$ Orte mit Abständen $d_{ij}$ und Knotenpreisen $\pi_i$. Die Formeln zeigen, wie daraus die untere Schranke $w(\pi)$ und der Alpha-Wert $\alpha_{ij}$ einer Kante entstehen, wie man damit Kanten beweisbar streicht, wie die Preise gesucht werden und wie die Lücke zur Bezugstour gemessen wird.
+
+| Symbol | Bedeutung |
+|---|---|
+| $n$ | Zahl der Orte |
+| $d_{ij}$ | Abstand der Orte $i$ und $j$ (aufgerundet) |
+| $\pi_i$ | Knotenpreis des Orts $i$, wird zu jeder Kante an $i$ addiert |
+| $c_{ij}$, $c_e$ | Länge der Kante $(i,j)$ bzw. $e$ mit Preisen |
+| $T$ | ein 1-Baum (Spannbaum ohne Ort 0, plus zwei Kanten an Ort 0) |
+| $w(\pi)$ | untere Schranke aus dem kleinsten 1-Baum |
+| $\alpha_{ij}$ | Alpha-Wert: um so viel wird der kleinste 1-Baum länger, wenn er die Kante $(i,j)$ enthalten muss |
+| $U$ | Länge einer bekannten Tour |
+| $g_i^{(k)}$, $t_k$ | Grad des Orts $i$ im 1-Baum im Schritt $k$ und Schrittweite des Schritts $k$ |
+| $L$, $B$ | Länge einer Tour und Länge der Bezugstour |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/kandidatenkanten-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(TX.MATHE)
 
 st.markdown("---")
 st.caption(
     "Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – "
     "Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). "
-    "Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html)."
+    "Mehr zur Reihe: [Rundreise: Start, Schranke, Beweis, Einbahn](https://sebastianhanisch.net/konzepte-rundreise.html)."
 )
