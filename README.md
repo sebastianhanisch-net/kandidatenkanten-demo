@@ -176,7 +176,7 @@ Die Alpha-Liste hängt an den Knotenpreisen.
   Suchzeit zueinander verhalten, hängt von der Umsetzung ab.
 * Die Knotenpreise sind eine Näherung (Subgradienten-Verfahren, feste Schrittzahl). Eine Gegenprobe mit anderer Schrittweite
   verschob die mittlere Lücke der Alpha-Liste bei 1000 Orten je Kartenart um bis zu 0,25 Punkte, in beide Richtungen. Auch laut
-  Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/html/2407.03927v1); nur in Teilen gelesen) sind Alpha-Listen nicht
+  Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/abs/2407.03927)) sind Alpha-Listen nicht
   unfehlbar.
 * Der Bezug ist bei 500 und 1000 Orten (und auf einer von 50 Karten mit 200 Orten) nicht als Optimum bewiesen; die Lücken sind dort
   eher zu klein als zu groß. Auf den Live-Karten ist der Bezug die kürzeste Tour, die diese Rechnung gefunden hat.

@@ -68,7 +68,7 @@ st.markdown(TX.EINLEITUNG)
 with st.expander("💬 In einfachen Worten"):
     st.markdown(
         """
-Wer eine lange Rundreise Schritt für Schritt verbessert, probiert nicht jede Verbindung aus. Jeder Ort bekommt eine kurze Liste von Nachbarn, und neue Verbindungen entstehen nur zwischen Orten, von denen einer auf der Liste des anderen steht.
+Wer eine lange Rundreise Schritt für Schritt verbessert, probiert nicht jede Verbindung aus. Jeder Ort bekommt eine kurze Liste von Nachbarn. Jeden Umbau beginnt die Suche bei einem Ort aus einer Liste; welche Verbindungen dabei neu entstehen, ergibt sich daraus, und nicht jede muss auf einer Liste stehen. Dazu kommen kleine zufällige Umbauten, die keine Liste ansehen.
 
 Diese Demo vergleicht drei Arten, die Liste zu füllen: die nächsten Orte, die nächsten Orte aus jeder Himmelsrichtung und die Orte, die zu einem möglichst billigen Verbindungsnetz aller Orte am besten passen. Die Suche ist für alle drei gleich, und alle bekommen gleich viel Rechenarbeit.
 
@@ -156,8 +156,8 @@ st.markdown("---")
 
 st.subheader("🔬 Was steht in der Liste?")
 st.markdown(
-    "Der **Kandidatengraph** (grau) enthält jede Verbindung, die in mindestens einer Liste steht: Mit solchen Verbindungen beginnt "
-    "die Suche ihre Züge. Rot sind die Verbindungen der "
+    "Der **Kandidatengraph** (grau) enthält jede Verbindung, die in mindestens einer Liste steht: Jeden Verbesserungszug beginnt "
+    "die Suche bei einem Ort aus einer Liste. Rot sind die Verbindungen der "
     + ("Bezugstour" if a.vorgerechnet else "kürzesten gefundenen Tour")
     + ", die in keiner Liste stehen."
 )

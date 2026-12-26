@@ -321,7 +321,7 @@ def lokalsuche(d, tour, nachbarn=None, k: int = 10) -> Abstieg:
 class Ils:
     """Iterated Local Search, Schritt für Schritt (`kick()`).
 
-    Kick = Double Bridge auf zwei benachbarten kurzen Teilstücken: a B C e wird a C B e.
+    Kick = zwei benachbarte kurze Teilstücke tauschen (drei neue Kanten): a B C e wird a C B e.
     schwelle = 0: nur eine echte Verbesserung wird behalten. schwelle > 0 (z. B. 0.001): behalten wird jede Tour bis
     (1 + schwelle) mal Bestwert; die beste Tour bleibt gespeichert.
     Attribute: beste (Länge), beste_tour, aktuell, kicks, bewertet, verlauf [(kicks, bewertet, beste), ...]."""
@@ -349,7 +349,7 @@ class Ils:
         return self.suche.bewertet
 
     def _tritt(self) -> list:
-        """Zufälligen Double-Bridge-Kick ausführen; Rückgabe: die sechs Orte an den neuen Kanten."""
+        """Zufälligen Kick (Tausch zweier benachbarter Teilstücke) ausführen; Rückgabe: die sechs Orte an den neuen Kanten."""
         s = self.suche
         D, t, n = s.D, s.t, s.n
         i = self.rng.below(n)

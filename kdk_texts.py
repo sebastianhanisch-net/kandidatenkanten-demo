@@ -40,9 +40,10 @@ SO_FUNKTIONIERT = """
 3. Hilft kein Zug mehr, wird die Tour ein wenig zufällig umgebaut und neu verbessert; behalten wird das Ergebnis nur, wenn es
    kürzer ist (**Iterated Local Search**).
 
-**Wo die Liste eingreift:** Jeder Zug beginnt mit einer neuen Verbindung von einem Ort zu einem Ort aus **seiner Liste**. Die
-übrigen neuen Verbindungen des Zugs ergeben sich daraus. Fehlt eine gute Verbindung in beiden Listen ihrer Enden, kann die Suche
-sie nur noch nebenbei bekommen.
+**Wo die Liste eingreift:** Für jeden Zug kommen als Anknüpfungspunkt nur Orte aus **der Liste** eines Ortes in Frage. Bei 2-opt ist die Verbindung dorthin
+eine der zwei neuen; bei Or-opt wird das Teilstück neben einen solchen Ort gesetzt, je nach Richtung mit dem einen oder dem anderen
+Ende an ihn. Die übrigen neuen Verbindungen ergeben sich daraus und müssen auf keiner Liste stehen, ebenso wenig die des zufälligen
+Umbaus in Schritt 3. Fehlt eine gute Verbindung in beiden Listen ihrer Enden, kann die Suche sie nur noch nebenbei bekommen.
 
 | Liste | Was steht drin? |
 |---|---|
@@ -168,22 +169,23 @@ STREICHEN_ERKLAERT = (
 )
 
 STREICHEN_LITERATUR = (
-    "Es gibt weitere Streichregeln, zum Beispiel von Hougardy und Schroeder (2014, [arXiv 1402.7301](https://arxiv.org/abs/1402.7301); "
-    "nur die Kurzfassung gelesen). Sie sind hier nicht nachgebaut und nicht mit dieser Regel verglichen."
+    "Es gibt weitere Streichregeln, zum Beispiel von Hougardy und Schroeder (2014, [arXiv 1402.7301](https://arxiv.org/abs/1402.7301)): "
+    "Auf den TSPLIB-Instanzen bleiben nach ihren Angaben mit ihrem Hauptsatz etwa 30·n Kanten oder weniger übrig, mit zusätzlichen "
+    "Methoden und einer Backtracking-Suche etwa 5·n. Sie sind hier nicht nachgebaut und nicht mit dieser Regel verglichen."
 )
 
 HEATMAPS = (
     "**Dieser Reiter ist nur Literatur, nichts davon ist hier nachgerechnet.**\n\n"
     "Neuere Verfahren lassen ein neuronales Netz für jede Verbindung schätzen, wie wahrscheinlich sie zur besten Tour gehört "
     "(**Heatmap**), und suchen dann mit einer zufallsgesteuerten Suche (Monte-Carlo-Baumsuche). Xia und andere (ICML 2024, "
-    "[arXiv 2406.03503](https://arxiv.org/html/2406.03503v1); nur in Teilen gelesen) haben daneben eine Heatmap ohne jedes Lernen "
+    "[arXiv 2406.03503](https://arxiv.org/abs/2406.03503)) haben daneben eine Heatmap ohne jedes Lernen "
     "gestellt: **SoftDist**, ein Softmax über die Entfernung (je näher, desto höher der Wert). In ihrem Aufbau (gleichverteilte "
     "Orte, 1000 Stück, Abstand zur Lösung des Programms Concorde) lag SoftDist nahe an mehreren gelernten Verfahren, aber nicht vor "
     "allen:\n\n"
     "| Heatmap | Abstand zu Concorde |\n|---|---|\n| DIFUSCO (gelernt) | 1,18 % |\n| SoftDist (ohne Lernen) | 2,20 % |\n"
     "| Att-GCN (gelernt) | 2,37 % |\n| DIMES (gelernt) | 2,44 % |\n\n"
-    "Die Zahlen gelten für ihre Suche und ihre Rechenzeiten. Ein Autor eines der kritisierten Verfahren widerspricht der Arbeit "
-    "([arXiv 2406.09441](https://arxiv.org/abs/2406.09441); nur in Teilen gelesen).\n\n"
+    "Die Zahlen gelten für ihre Suche und ihre Rechenzeiten. Yimeng Min, Erstautor eines der verglichenen Verfahren, widerspricht: "
+    "Zeiten und Hardware seien nicht einheitlich gemessen worden ([arXiv 2406.09441](https://arxiv.org/abs/2406.09441)).\n\n"
     "**Was das mit dieser Seite zu tun hat** (eigene Überlegung): Nimmt man von einer solchen Heatmap je Ort nur die K höchsten "
     "Werte als Kandidatenliste, dann ist SoftDist genau die **Entfernungsliste**, denn ein Softmax ändert die Reihenfolge nicht. "
     "Ob eine gelernte Heatmap eine bessere Liste ergibt, wurde hier nicht gemessen."
@@ -197,7 +199,7 @@ GRENZEN_TABELLE = """
 | 200 bis 1000 Orte | Größere Karten wurden nicht gemessen. |
 | Eine einfache Suche mit 2-opt und Or-opt | Stärkere Verfahren mit längeren Zügen ([Lin-Kernighan](https://sebastianhanisch-lin-kernighan-demo.streamlit.app/), LKH) wurden hier nicht verglichen. |
 | Die Bezugstour ist „die beste bekannte“ | Bei 500 und 1000 Orten (und auf einer Karte mit 200) ist sie nicht als Optimum bewiesen; die Lücken sind dort eher zu klein als zu groß. |
-| Alpha-Listen aus näherungsweise bestimmten Knotenpreisen | Auch laut Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/html/2407.03927v1); nur in Teilen gelesen) sind Alpha-Listen nicht unfehlbar. |
+| Alpha-Listen aus näherungsweise bestimmten Knotenpreisen | Auch laut Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/abs/2407.03927)) sind Alpha-Listen nicht unfehlbar. |
 """
 
 ANNAHMEN = """
@@ -213,7 +215,7 @@ ANNAHMEN = """
   Suchzeit zueinander verhalten, hängt von der Umsetzung ab.
 * Die Knotenpreise sind eine Näherung (Subgradienten-Verfahren, feste Schrittzahl). Eine Gegenprobe mit anderer Schrittweite
   verschob die mittlere Lücke der Alpha-Liste bei 1000 Orten je Kartenart um bis zu 0,25 Punkte, in beide Richtungen. Auch laut
-  Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/html/2407.03927v1); nur in Teilen gelesen) sind Alpha-Listen nicht
+  Heins und anderen (2024, [arXiv 2407.03927](https://arxiv.org/abs/2407.03927)) sind Alpha-Listen nicht
   unfehlbar.
 * Der Bezug ist bei 500 und 1000 Orten (und auf einer von 50 Karten mit 200 Orten) nicht als Optimum bewiesen; die Lücken sind dort
   eher zu klein als zu groß. Auf den Live-Karten ist der Bezug die kürzeste Tour, die diese Rechnung gefunden hat.
